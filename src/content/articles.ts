@@ -1,0 +1,27 @@
+export type Article = { slug: string; title: string; summary: string; sections: [string, string][] };
+
+export const POSTS: Article[] = [
+ { slug: "speed-to-lead-basics", title: "The first five minutes after a form fill", summary: "Why response time matters and what to do with the time you win.", sections: [["Attention is brief","A person who just asked for information is still thinking about the problem. An hour later they are in a meeting, and the next day they barely remember your name. Reaching them early is less about pressure and more about relevance."],["Speed is not enough","A fast call with nothing to say wastes the advantage. Open by referring to what they asked for, ask one useful question and offer a clear next step."],["Measure it honestly","Record the time from submission to first real conversation, not to the first automated email."]] },
+ { slug: "writing-a-voice-playbook", title: "Writing a playbook a voice agent can follow", summary: "Short sentences, clear rules and a definition of done.", sections: [["Write for the ear","Spoken answers need to be short. If a sentence cannot be said in one breath, cut it."],["State the finish line","Tell the agent what a successful call looks like: a booked slot, a qualified note or a polite close."],["List the never-rules","Discounts, roadmap promises and competitor claims belong in guardrails, written as plain prohibitions."]] },
+ { slug: "objection-practice", title: "Objections are questions in disguise", summary: "How to rehearse the pushbacks you hear most.", sections: [["Collect real ones","Ask reps for the exact words buyers use. Paraphrases lose the emotion that matters."],["Acknowledge, then ask","Agreeing that the concern is reasonable lowers the temperature. A question then reveals what is underneath."],["Know when to stop","A clear second no deserves a gracious exit."]] },
+ { slug: "consent-and-calling", title: "Consent before automation", summary: "A practical checklist before any automated outreach.", sections: [["Know your rules","Laws on automated and AI-generated calls differ by country and state. Get legal advice for the markets you serve."],["Keep proof","Store when and how consent was given."],["Honour opt-outs immediately","A suppression list only works if every system checks it."]] },
+ { slug: "scoring-calls", title: "Scoring calls without fooling yourself", summary: "Use model assessments as a guide and transcripts as the truth.", sections: [["Scores are signals","A generated score is an opinion. Spot-check transcripts, especially the high ones."],["Count with code","Totals and rates should be calculated from records, never summarised from memory by a model."],["Change one thing","When testing a playbook edit, keep everything else fixed."]] },
+ { slug: "expansion-conversations", title: "Check-ins customers do not dread", summary: "Make the call about their goals.", sections: [["Lead with their outcome","Ask what they hoped to achieve this quarter before mentioning your plans."],["Surface friction","Small annoyances often say more than satisfaction scores."],["Follow through","Nothing damages trust like an issue raised twice."]] },
+];
+
+export const GUIDES: Article[] = [
+ { slug: "digitalrep-vs-manual-dialing", title: "DigitalRep and manual dialling", summary: "Where people win and where software helps.", sections: [["People","Reps read a room, improvise and build relationships. Keep them on complex, high-value conversations."],["Agents","Agents apply the same discovery every time and never forget to log the call."],["Together","Use agents to rehearse and to cover routine first conversations, with humans reviewing outcomes."]] },
+ { slug: "digitalrep-vs-phone-menus", title: "Voice agents and phone menus", summary: "Conversation instead of button presses.", sections: [["Menus","Predictable and cheap, but callers must fit your categories."],["Agents","Callers explain in their own words. That flexibility needs guardrails and testing."],["Choosing","Keep menus for simple routing; use an agent where discovery matters."]] },
+ { slug: "digitalrep-vs-chat-widgets", title: "Voice agents and chat widgets", summary: "Two front doors for two moods.", sections: [["Chat","Good for quick facts and people at a desk who prefer typing."],["Voice","Better for nuance, objections and buyers on the move."],["Consistency","Whatever the channel, answer from the same knowledge."]] },
+ { slug: "digitalrep-vs-outsourced-calling", title: "Voice agents and outsourced calling teams", summary: "Trade-offs in control and cost.", sections: [["Outsourcing","Adds people quickly, though product knowledge and quality vary."],["Agents","Changes to the playbook apply at once and every transcript is available."],["Reality check","Live telephone delivery in DigitalRep is still planned, so compare against what you need today."]] },
+];
+
+// Fictional scenarios, always labelled as such in the UI.
+export const STORIES = [
+ ["software-trial","Northwind","Software","turning trial sign-ups into demos"],
+ ["home-services","Brightline","Home services","covering after-hours enquiries"],
+ ["training-provider","Cedarway","Education","following up webinar attendees"],
+ ["logistics","Haulstack","Logistics","reviving dormant quotes"],
+ ["clinic-group","Fernvale","Clinics","confirming appointments"],
+ ["agency","Kitebox","Agency","qualifying referral enquiries"],
+].map(([slug, name, industry, goal]) => ({ slug, name, industry, goal }));
