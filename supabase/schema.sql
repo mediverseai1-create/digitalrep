@@ -105,5 +105,6 @@ create policy knowledge_tenant on storage.objects for all to authenticated
   using (bucket_id = 'knowledge' and (storage.foldername(name))[1] = public.my_org()::text)
   with check (bucket_id = 'knowledge' and (storage.foldername(name))[1] = public.my_org()::text);
 
--- Activate a paid plan ONLY after confirming the payment in your payment provider:
--- update public.organizations set plan='growth', plan_note='invoice #123' where owner_id=(select id from auth.users where email='customer@example.com');
+-- Now run upgrade.sql (current plans and table privileges).
+-- Manual activation, ONLY after confirming the payment in your payment provider:
+-- update public.organizations set plan='starter', plan_note='invoice #123' where owner_id=(select id from auth.users where email='customer@example.com');

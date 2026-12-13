@@ -5,7 +5,7 @@ type Msg = { role: "user" | "agent"; text: string };
 async function gemini(system: string, messages: Msg[], json = false): Promise<string> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error("AI is not configured. Set GEMINI_API_KEY on the server.");
-  const model = process.env.GEMINI_MODEL || "gemini-flash-latest";
+  const model = process.env.GEMINI_MODEL || "gemini-flash-lite-latest";
   const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: "POST",
     headers: { "content-type": "application/json", "x-goog-api-key": key },
