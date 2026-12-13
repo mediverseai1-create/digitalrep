@@ -26,7 +26,7 @@ h3{font-size:21px;font-weight:500;letter-spacing:-.02em;line-height:1.2}
 .announce{background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:7px 12px}
 .hdr{position:sticky;top:8px;z-index:50;margin:8px 8px 0;height:64px;margin-bottom:-72px;background:#000;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 24px}
 .logo{display:flex;align-items:center;gap:8px;font-size:22px;font-weight:700;letter-spacing:-.04em}
-.logo i{width:24px;height:24px;border-radius:50% 50% 50% 4px;background:var(--accent)}
+.logo img{width:34px;height:34px;border-radius:9px}
 .nav{display:flex;gap:30px;font-size:14px}
 .drop>button{cursor:pointer;padding:20px 0}
 .menu{position:absolute;left:50%;top:60px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);background:#fffefd;color:var(--ink);border:1px solid var(--line);border-radius:24px;padding:22px;display:none;gap:28px;box-shadow:0 30px 70px rgba(18,17,13,.18)}
