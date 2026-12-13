@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { session } from "@/lib/supabase";
 import { LIMITS, PAID, paymentLink, type PlanId } from "@/lib/plans";
 
@@ -16,7 +15,7 @@ export default async function Page() {
         <div className="card" key={p.id}><h3>{p.name}</h3><p className="my-2 text-3xl">{p.price}</p><p className="muted mb-3">{LIMITS[p.id]} calls a month</p>
           {org.plan === p.id ? <span className="tag">Current plan</span>
             : org.plan === "free" && link ? <a className="sbtn inline-block" href={checkout(link)} rel="noreferrer">Subscribe</a>
-            : <Link className="ghost inline-block" href="/demo">Contact us to {org.plan === "free" ? "upgrade" : "switch"}</Link>}
+            : <p className="muted text-sm">{org.plan === "free" ? "Checkout is temporarily unavailable." : "To move to this plan, cancel your current subscription first."}</p>}
         </div>); })}</div>
       <p className="note">Your plan changes once Stripe confirms the payment to our server, usually within a minute. Returning from checkout does not activate anything by itself.</p>
     </>

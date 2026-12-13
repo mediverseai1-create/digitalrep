@@ -1,11 +1,11 @@
-export type Page = { slug: string; title: string; tagline: string; intro: string; problem: [string, string[]]; answer: [string, string]; features: [string, string][]; planned: boolean };
+export type Page = { slug: string; title: string; tagline: string; intro: string; problem: [string, string[]]; answer: [string, string]; features: [string, string][] };
 
 export const PAGES: Page[] = [
  {
   "slug": "inbound",
   "title": "Inbound",
-  "tagline": "Give every raised hand a real conversation",
-  "intro": "Design an agent that greets new interest, asks the questions your best rep would ask, and proposes a time while the buyer is still paying attention.",
+  "tagline": "Convert inbound demand into qualified pipeline",
+  "intro": "DigitalRep AI conducts discovery, decides fit against your criteria and records the next step, so revenue teams act on every conversation with evidence.",
   "problem": [
    "Interest fades faster than your queue moves",
    [
@@ -35,14 +35,13 @@ export const PAGES: Page[] = [
     "Coach by example",
     "Flag a weak reply and turn it into a rule for the next call."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "outbound",
   "title": "Outbound",
-  "tagline": "Rehearse the outreach before a prospect hears it",
-  "intro": "Turn your list, proof points and offer into an agent that opens well, handles the brush-off and knows when to stop.",
+  "tagline": "Prove the outreach before it touches your market",
+  "intro": "AI agents stress-test openings and objection handling against realistic buyers, then score each conversation, so your team scales only what performs.",
   "problem": [
    "Volume without preparation burns the list",
    [
@@ -52,7 +51,7 @@ export const PAGES: Page[] = [
    ]
   ],
   "answer": [
-   "Practise, measure, then scale",
+   "Practice, measure, then scale",
    "Import contacts, give the agent context on each one and run conversations against realistic pushback before anything goes out."
   ],
   "features": [
@@ -72,14 +71,13 @@ export const PAGES: Page[] = [
     "Outcome tracking",
     "See which playbooks lead to booked meetings."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "expansion",
   "title": "Expansion",
-  "tagline": "The customers you have are your warmest market",
-  "intro": "Prepare check-in conversations that find seat growth, new use cases and early churn warnings.",
+  "tagline": "Turn your installed base into a revenue engine",
+  "intro": "AI agents analyze account context, probe for adoption gaps and surface expansion and churn signals your account teams can act on.",
   "problem": [
    "Accounts drift while everyone chases new logos",
    [
@@ -109,20 +107,19 @@ export const PAGES: Page[] = [
     "Renewal notes",
     "Summaries give the next conversation a head start."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/speed-to-lead",
   "title": "Speed to lead",
-  "tagline": "Answer while the tab is still open",
+  "tagline": "Meet demand at the moment of intent",
   "intro": "An agent prepared for the first minute: greet, confirm what they asked for, qualify and offer a slot.",
   "problem": [
    "The delay is where deals leak",
    [
     "A buyer requests information and compares three vendors while waiting.",
     "Routing alerts do not create extra rep capacity.",
-    "Late-night enquiries wait for Monday."
+    "Late-night inquiries wait for Monday."
    ]
   ],
   "answer": [
@@ -146,8 +143,7 @@ export const PAGES: Page[] = [
     "Rep briefing",
     "A summary and score land in the call log."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/inbound-lead-qualification",
@@ -183,8 +179,7 @@ export const PAGES: Page[] = [
     "Review queue",
     "Borderline conversations are easy to filter and re-read."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/automated-meeting-scheduling",
@@ -220,8 +215,7 @@ export const PAGES: Page[] = [
     "Calendar webhook",
     "Send the outcome to your own scheduling automation."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/customer-onboarding",
@@ -237,8 +231,8 @@ export const PAGES: Page[] = [
    ]
   ],
   "answer": [
-   "Structured check-ins without the calendar tetris",
-   "Load your setup steps into the knowledge base and the agent walks through them one at a time."
+   "Structured onboarding at scale",
+   "Load your setup steps into the knowledge base and the AI agent guides each account through them, capturing blockers as it goes."
   ],
   "features": [
    [
@@ -251,14 +245,13 @@ export const PAGES: Page[] = [
    ],
    [
     "Blocker capture",
-    "Unresolved issues are summarised for your team."
+    "Unresolved issues are summarized for your team."
    ],
    [
     "Tone control",
     "Warm, direct or concise."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/customer-expansion",
@@ -292,10 +285,9 @@ export const PAGES: Page[] = [
    ],
    [
     "Opportunity notes",
-    "Signals are summarised per call."
+    "Signals are summarized per call."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/outbound-lead-generation",
@@ -325,19 +317,18 @@ export const PAGES: Page[] = [
    ],
    [
     "Permission-based openings",
-    "Respectful, with an easy way out."
+    "Respectful, with a clear option to decline."
    ],
    [
     "CSV import",
     "Bring your list in minutes."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/lead-nurture",
   "title": "Lead nurture",
-  "tagline": "Stay useful until the timing is right",
+  "tagline": "Stay relevant until the buyer is ready",
   "intro": "Plan follow-ups that add something each time and notice when interest returns.",
   "problem": [
    "Repeating yourself is not nurturing",
@@ -368,14 +359,13 @@ export const PAGES: Page[] = [
     "Status tracking",
     "Know who is warm, cold or restricted."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/lead-reactivation",
   "title": "Lead reactivation",
   "tagline": "Reopen the list you gave up on",
-  "intro": "Approach old enquiries with honesty and a fresh reason to talk.",
+  "intro": "Approach old inquiries with honesty and a fresh reason to talk.",
   "problem": [
    "Your CRM is full of unfinished conversations",
    [
@@ -405,50 +395,12 @@ export const PAGES: Page[] = [
     "Priority view",
     "Filter by the latest outcome."
    ]
-  ],
-  "planned": false
- },
- {
-  "slug": "products/website-retargeting",
-  "title": "Visitor retargeting",
-  "tagline": "Follow up on intent, not just identity",
-  "intro": "Turn knowledge of what an account looked at into a helpful, unintrusive conversation.",
-  "problem": [
-   "Most visitors leave without a word",
-   [
-    "Pricing page visits go unnoticed.",
-    "Generic ads are the only follow-up.",
-    "Sales finds out weeks later."
-   ]
-  ],
-  "answer": [
-   "Relevant and restrained",
-   "Add the interest you observed to the contact record and the agent tailors its opening around it."
-  ],
-  "features": [
-   [
-    "Interest notes",
-    "Record pages or topics per contact."
-   ],
-   [
-    "Gentle openers",
-    "Helpful without sounding like surveillance."
-   ],
-   [
-    "Automated tracking",
-    "Planned."
-   ],
-   [
-    "Restrictions first",
-    "Consent rules come before outreach."
-   ]
-  ],
-  "planned": true
+  ]
  },
  {
   "slug": "products/closed-lost",
   "title": "Closed-lost revival",
-  "tagline": "A no often means not like that",
+  "tagline": "Recover revenue from deals you marked lost",
   "intro": "Revisit lost deals with the objection that stopped them in mind.",
   "problem": [
    "Lost reasons expire",
@@ -479,13 +431,12 @@ export const PAGES: Page[] = [
     "Measured outcomes",
     "Track reopened opportunities."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/competitive-takeout",
   "title": "Competitive takeout",
-  "tagline": "Win on substance, not mud",
+  "tagline": "Win displacement deals on facts",
   "intro": "Prepare fair, factual answers for buyers using another tool.",
   "problem": [
    "Incumbents win by default",
@@ -516,13 +467,12 @@ export const PAGES: Page[] = [
     "No disparagement",
     "Set it as a rule once."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/event-registration",
   "title": "Event registration",
-  "tagline": "Fill the room with the right people",
+  "tagline": "Drive qualified event attendance",
   "intro": "Invite, answer questions and confirm attendance in one conversation.",
   "problem": [
    "Invites get skimmed",
@@ -553,14 +503,13 @@ export const PAGES: Page[] = [
     "Export",
     "Download the outcomes."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/event-follow-up",
   "title": "Event follow-up",
-  "tagline": "Act before the badge is forgotten",
-  "intro": "Turn booth scans and webinar lists into specific next steps.",
+  "tagline": "Act while event interest is high",
+  "intro": "AI turns booth scans and webinar lists into specific next steps.",
   "problem": [
    "Event leads cool quickly",
    [
@@ -588,16 +537,15 @@ export const PAGES: Page[] = [
    ],
    [
     "Handoff summary",
-    "Reps get the gist."
+    "Reps receive the key facts."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/event-no-show",
   "title": "No-show recovery",
   "tagline": "Missed is not the same as lost",
-  "intro": "Reconnect with registrants who did not make it, without guilt.",
+  "intro": "Re-engage registrants who missed your event with AI-led conversations that lead with the most relevant takeaway.",
   "problem": [
    "Many registrants never appear",
    [
@@ -612,8 +560,8 @@ export const PAGES: Page[] = [
   ],
   "features": [
    [
-    "Friendly framing",
-    "No scolding."
+    "Respectful framing",
+    "Every opening leads with value to the account."
    ],
    [
     "Replay highlights",
@@ -627,8 +575,7 @@ export const PAGES: Page[] = [
     "Recorded outcomes",
     "Every result is stored."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "products/plg-conversion",
@@ -664,16 +611,15 @@ export const PAGES: Page[] = [
     "Qualified handoff",
     "Flag larger teams for sales."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform",
   "title": "Platform",
-  "tagline": "One workspace for every sales conversation",
-  "intro": "Agents, contacts, knowledge, call review and analytics share the same data, so what you learn in one place improves the next call.",
+  "tagline": "The AI system of record for sales conversations",
+  "intro": "Agents converse, the AI analyzes and scores every exchange, and analytics show revenue leaders which decisions move pipeline.",
   "problem": [
-   "Scattered tools hide the picture",
+   "Disconnected tools hide the revenue picture",
    [
     "Scripts live in documents.",
     "Call notes live in inboxes.",
@@ -681,8 +627,8 @@ export const PAGES: Page[] = [
    ]
   ],
   "answer": [
-   "Prepare, converse, review",
-   "Build an agent, talk to it, read the assessment and update the playbook without leaving the workspace."
+   "One loop: converse, analyze, improve",
+   "Build an agent, run the conversation, read the AI assessment and update the playbook inside a single workspace."
   ],
   "features": [
    [
@@ -701,14 +647,13 @@ export const PAGES: Page[] = [
     "Open data",
     "Webhooks and CSV exports."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform/contact-database",
   "title": "Contact database",
   "tagline": "Everyone your agents talk to, in one place",
-  "intro": "Store contacts with company, role notes and status, search them and export them whenever you like.",
+  "intro": "Store contacts with company, role notes and status, search them and export them on demand.",
   "problem": [
    "Scattered lists create awkward calls",
    [
@@ -736,52 +681,14 @@ export const PAGES: Page[] = [
    ],
    [
     "Export",
-    "Your data leaves whenever you want."
+    "Your data leaves on demand."
    ]
-  ],
-  "planned": false
- },
- {
-  "slug": "platform/ai-prospecting",
-  "title": "AI prospecting",
-  "tagline": "Research that shapes the opener",
-  "intro": "Put what you know about an account in front of the agent before it speaks.",
-  "problem": [
-   "Research is the first thing skipped",
-   [
-    "Reps open cold.",
-    "Notes are unread.",
-    "Time runs out."
-   ]
-  ],
-  "answer": [
-   "Preparation on demand",
-   "The agent reads your contact notes and documents before it speaks. Live web search is on the roadmap."
-  ],
-  "features": [
-   [
-    "Account notes",
-    "Used in every test conversation."
-   ],
-   [
-    "Documents",
-    "Your value proposition shapes the angle."
-   ],
-   [
-    "No invention",
-    "The agent is told not to claim facts it lacks."
-   ],
-   [
-    "Web search",
-    "Planned."
-   ]
-  ],
-  "planned": true
+  ]
  },
  {
   "slug": "platform/lead-qualification",
   "title": "Qualification criteria",
-  "tagline": "Define good once",
+  "tagline": "One qualification standard, enforced by AI",
   "intro": "Write the conditions that make a buyer worth a rep's time.",
   "problem": [
    "Fuzzy criteria create fuzzy pipeline",
@@ -812,160 +719,11 @@ export const PAGES: Page[] = [
     "Iteration",
     "Edit and re-test immediately."
    ]
-  ],
-  "planned": false
- },
- {
-  "slug": "platform/website-visitor-tracking",
-  "title": "Visitor tracking",
-  "tagline": "Bring site intent into the conversation",
-  "intro": "Know what drew a buyer in before the conversation starts.",
-  "problem": [
-   "Anonymous traffic teaches nothing",
-   [
-    "Interest is invisible.",
-    "Follow-up is generic.",
-    "Timing is guesswork."
-   ]
-  ],
-  "answer": [
-   "Signals with consent",
-   "A tracking script is planned. Today you can record interest on contacts manually or by import."
-  ],
-  "features": [
-   [
-    "Manual notes",
-    "Available now."
-   ],
-   [
-    "Tracking script",
-    "Planned."
-   ],
-   [
-    "Company matching",
-    "Planned."
-   ],
-   [
-    "Consent controls",
-    "Required before launch."
-   ]
-  ],
-  "planned": true
- },
- {
-  "slug": "platform/signals-and-triggers",
-  "title": "Signals and triggers",
-  "tagline": "Act when something changes",
-  "intro": "Start the right conversation when an account shows a reason.",
-  "problem": [
-   "Good timing is usually luck",
-   [
-    "Job changes go unseen.",
-    "Funding news arrives late.",
-    "Usage spikes are missed."
-   ]
-  ],
-  "answer": [
-   "Your events, your rules",
-   "Automated triggers are planned. Until then, import a filtered list whenever your source system flags accounts."
-  ],
-  "features": [
-   [
-    "List-based triggers",
-    "Available through CSV import."
-   ],
-   [
-    "Event ingestion",
-    "Planned."
-   ],
-   [
-    "Rules engine",
-    "Planned."
-   ],
-   [
-    "Notifications",
-    "Planned."
-   ]
-  ],
-  "planned": true
- },
- {
-  "slug": "platform/multi-channel-sequences",
-  "title": "Multi-channel sequences",
-  "tagline": "One story across voice and text",
-  "intro": "Plan the order of touches so each builds on the last.",
-  "problem": [
-   "Channels that ignore each other annoy buyers",
-   [
-    "Email says one thing, the call another.",
-    "Nobody stops after a reply.",
-    "Cadences are copy-pasted."
-   ]
-  ],
-  "answer": [
-   "Coordinated follow-through",
-   "Automated sending needs email and telephony providers and is planned. Playbooks can already describe the sequence."
-  ],
-  "features": [
-   [
-    "Voice rehearsal",
-    "Available now in test calls."
-   ],
-   [
-    "Email sending",
-    "Planned."
-   ],
-   [
-    "SMS and WhatsApp",
-    "Planned."
-   ],
-   [
-    "Reply detection",
-    "Planned."
-   ]
-  ],
-  "planned": true
- },
- {
-  "slug": "platform/sequence-builder",
-  "title": "Sequence builder",
-  "tagline": "Lay out every step before launch",
-  "intro": "Draft the path from first touch to booked meeting in your playbook.",
-  "problem": [
-   "Improvised cadences cannot be improved",
-   [
-    "Steps vary by rep.",
-    "No version history.",
-    "No clear exit."
-   ]
-  ],
-  "answer": [
-   "Write it down, then test it",
-   "Use playbooks to define steps today. A visual builder is planned."
-  ],
-  "features": [
-   [
-    "Playbook drafting",
-    "Available now."
-   ],
-   [
-    "Visual canvas",
-    "Planned."
-   ],
-   [
-    "Branching",
-    "Planned."
-   ],
-   [
-    "Exit rules",
-    "Written as guardrails today."
-   ]
-  ],
-  "planned": true
+  ]
  },
  {
   "slug": "platform/smart-replies",
-  "title": "Smart replies",
+  "title": "Objection handling",
   "tagline": "Good answers to hard questions",
   "intro": "The agent responds to objections using your approved material.",
   "problem": [
@@ -997,14 +755,13 @@ export const PAGES: Page[] = [
     "Guardrails",
     "Limits you set."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform/multilingual-outreach",
   "title": "Multilingual conversations",
   "tagline": "Meet buyers in their language",
-  "intro": "Choose an agent language and test how it sounds.",
+  "intro": "Set an agent's language and test its conversations. Spoken quality depends on the voices available in the browser.",
   "problem": [
    "English only limits your market",
    [
@@ -1034,14 +791,13 @@ export const PAGES: Page[] = [
     "Review",
     "Transcripts are stored as spoken."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform/consented-calling",
-  "title": "Consented calling",
-  "tagline": "Permission is part of the product",
-  "intro": "Keep a restriction list and respect it before any outreach.",
+  "title": "Contact compliance",
+  "tagline": "Suppression rules enforced by the platform",
+  "intro": "Maintain a restriction list that blocks agent sessions with contacts who have opted out.",
   "problem": [
    "Calling rules carry real penalties",
    [
@@ -1068,28 +824,27 @@ export const PAGES: Page[] = [
     "Timestamps on records."
    ],
    [
-    "Dialling",
-    "Planned, pending a telephony provider."
+    "Team accountability",
+    "One restriction status that every agent session checks."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform/ai-phone-agent",
-  "title": "AI phone agent",
-  "tagline": "A voice that follows your playbook",
-  "intro": "Talk to your agent in the browser, hear it respond and coach it before it ever takes a live line.",
+  "title": "AI voice agent",
+  "tagline": "Voice AI that executes your playbook",
+  "intro": "Run live voice conversations with your agent in the browser. The AI responds from your playbook, then analyzes and scores the exchange.",
   "problem": [
-   "Untested agents embarrass brands",
+   "Unvalidated agents put revenue and brand at risk",
    [
-    "Surprise answers reach buyers.",
-    "Tone is wrong.",
-    "There is no way to review."
+    "Unexpected answers reach buyers.",
+    "Tone drifts from the brand.",
+    "No record exists to audit."
    ]
   ],
   "answer": [
-   "Hear it first",
-   "Browser voice testing is available now. Connecting a public phone number is planned."
+   "Validate before you scale",
+   "Every conversation is transcribed, assessed and coached, giving leaders evidence before a playbook is adopted."
   ],
   "features": [
    [
@@ -1105,11 +860,10 @@ export const PAGES: Page[] = [
     "Scored after each call."
    ],
    [
-    "Phone numbers",
-    "Planned."
+    "Guardrails",
+    "Rules the AI must follow in every reply."
    ]
-  ],
-  "planned": true
+  ]
  },
  {
   "slug": "platform/inbound-qualification",
@@ -1145,8 +899,7 @@ export const PAGES: Page[] = [
     "Webhook",
     "Push results onward."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform/lead-routing",
@@ -1175,64 +928,26 @@ export const PAGES: Page[] = [
     "Outcome, score and summary."
    ],
    [
-    "Native rules",
-    "Planned."
+    "Outcome labels",
+    "Route on the AI's decision: booked, qualified, follow-up, support or declined."
    ],
    [
-    "Live transfer",
-    "Planned."
+    "Call summaries",
+    "Owners receive the context with the handoff."
    ]
-  ],
-  "planned": false
- },
- {
-  "slug": "platform/deep-research",
-  "title": "Deep research",
-  "tagline": "Walk in knowing something",
-  "intro": "Collect the background that makes a conversation specific.",
-  "problem": [
-   "Buyers notice when you know nothing",
-   [
-    "Basic questions waste time.",
-    "Context is scattered.",
-    "Briefs are rare."
-   ]
-  ],
-  "answer": [
-   "Briefs from what you hold",
-   "Contact notes and uploaded documents form the agent's brief. External research is planned."
-  ],
-  "features": [
-   [
-    "Contact brief",
-    "Available now."
-   ],
-   [
-    "Document context",
-    "Available now."
-   ],
-   [
-    "Web research",
-    "Planned."
-   ],
-   [
-    "Source links",
-    "Planned."
-   ]
-  ],
-  "planned": true
+  ]
  },
  {
   "slug": "platform/ai-personalization",
-  "title": "Personalization",
-  "tagline": "Specific without being creepy",
+  "title": "Account context",
+  "tagline": "Every conversation informed by the account",
   "intro": "Use role, company and history to shape what the agent says.",
   "problem": [
-   "Mail merge is not personal",
+   "Generic outreach wastes pipeline",
    [
-    "First name only.",
-    "Irrelevant proof.",
-    "Repeated pitches."
+    "Messages ignore the buyer's role.",
+    "Proof points miss the industry.",
+    "Pitches repeat."
    ]
   ],
   "answer": [
@@ -1256,13 +971,12 @@ export const PAGES: Page[] = [
     "Honest",
     "No fabricated familiarity."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform/playbooks",
   "title": "Playbooks",
-  "tagline": "Your selling method, written down",
+  "tagline": "Your selling method, executed consistently",
   "intro": "Describe how to open, qualify, pitch, handle pushback and close.",
   "problem": [
    "Tribal knowledge does not scale",
@@ -1293,8 +1007,7 @@ export const PAGES: Page[] = [
     "Multiple agents",
     "One per motion."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform/knowledge-base",
@@ -1330,8 +1043,7 @@ export const PAGES: Page[] = [
     "Honest fallback",
     "The agent is told not to invent facts."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform/analytics",
@@ -1353,7 +1065,7 @@ export const PAGES: Page[] = [
   "features": [
    [
     "Outcome mix",
-    "See where calls end."
+    "See the AI's decision on every conversation, in aggregate."
    ],
    [
     "Daily volume",
@@ -1365,84 +1077,9 @@ export const PAGES: Page[] = [
    ],
    [
     "CSV export",
-    "Analyse elsewhere."
+    "Analyze elsewhere."
    ]
-  ],
-  "planned": false
- },
- {
-  "slug": "platform/mailbox-health",
-  "title": "Mailbox health",
-  "tagline": "Check your sending domain",
-  "intro": "Free tools to inspect SPF, DKIM, DMARC, BIMI and MX records.",
-  "problem": [
-   "Good messages land in spam",
-   [
-    "Missing records.",
-    "Weak policies.",
-    "No visibility."
-   ]
-  ],
-  "answer": [
-   "Look before you send",
-   "Use the checker tools now. Automated warm-up and rotation are planned."
-  ],
-  "features": [
-   [
-    "SPF check",
-    "Live DNS lookup."
-   ],
-   [
-    "DMARC check",
-    "Read your policy."
-   ],
-   [
-    "DKIM check",
-    "Verify a selector."
-   ],
-   [
-    "Warm-up",
-    "Planned."
-   ]
-  ],
-  "planned": false
- },
- {
-  "slug": "platform/number-management",
-  "title": "Number management",
-  "tagline": "Protect answer rates",
-  "intro": "Manage caller identity and number reputation.",
-  "problem": [
-   "Flagged numbers go unanswered",
-   [
-    "Spam labels.",
-    "No monitoring.",
-    "One number for everything."
-   ]
-  ],
-  "answer": [
-   "Built for when you dial",
-   "Number provisioning depends on a telephony integration and is planned."
-  ],
-  "features": [
-   [
-    "Branded caller ID",
-    "Planned."
-   ],
-   [
-    "Rotation",
-    "Planned."
-   ],
-   [
-    "Reputation alerts",
-    "Planned."
-   ],
-   [
-    "Restriction list",
-    "Available now."
-   ]
-  ],
-  "planned": true
+  ]
  },
  {
   "slug": "platform/crm-integration",
@@ -1458,8 +1095,8 @@ export const PAGES: Page[] = [
    ]
   ],
   "answer": [
-   "Connect the way you can today",
-   "Native connectors are planned. Webhooks and exports work now."
+   "Feed your system of record",
+   "Reviewed conversations post to your webhook, and contacts and calls export as CSV for any CRM."
   ],
   "features": [
    [
@@ -1471,15 +1108,14 @@ export const PAGES: Page[] = [
     "Contacts and calls."
    ],
    [
-    "Native Salesforce",
-    "Planned."
+    "Field-ready data",
+    "Outcome, score and summary in a consistent structure."
    ],
    [
-    "Native HubSpot",
-    "Planned."
+    "Full ownership",
+    "Your records export whenever you need them."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "platform/slack-integration",
@@ -1487,7 +1123,7 @@ export const PAGES: Page[] = [
   "tagline": "Tell the team when it matters",
   "intro": "Forward call results into a channel.",
   "problem": [
-   "Hot leads wait to be noticed",
+   "High-intent leads wait to be noticed",
    [
     "Dashboards go unchecked.",
     "Email alerts are ignored.",
@@ -1512,54 +1148,16 @@ export const PAGES: Page[] = [
     "Clear the field."
    ],
    [
-    "Interactive actions",
-    "Planned."
+    "Team visibility",
+    "The whole revenue team sees results as they arrive."
    ]
-  ],
-  "planned": false
- },
- {
-  "slug": "platform/review-intent",
-  "title": "Review-site intent",
-  "tagline": "Notice who is comparing",
-  "intro": "Follow up with accounts researching your category.",
-  "problem": [
-   "Comparison shopping happens quietly",
-   [
-    "You hear too late.",
-    "Signals sit unused.",
-    "Outreach is generic."
-   ]
-  ],
-  "answer": [
-   "Import the signal",
-   "Export intent lists from your review provider and import them. A direct connector is planned."
-  ],
-  "features": [
-   [
-    "CSV import",
-    "Available now."
-   ],
-   [
-    "Topic notes",
-    "Guide the opener."
-   ],
-   [
-    "Direct sync",
-    "Planned."
-   ],
-   [
-    "Scoring",
-    "Planned."
-   ]
-  ],
-  "planned": true
+  ]
  },
  {
   "slug": "platform/api",
-  "title": "API and webhooks",
-  "tagline": "Connect your own stack",
-  "intro": "Receive structured call results wherever you need them.",
+  "title": "Webhooks",
+  "tagline": "Deliver AI results into your stack",
+  "intro": "Receive structured conversation results wherever your systems need them.",
   "problem": [
    "Closed tools create silos",
    [
@@ -1569,8 +1167,8 @@ export const PAGES: Page[] = [
    ]
   ],
   "answer": [
-   "A simple payload",
-   "A JSON POST carries agent, contact, outcome, score and summary. An inbound REST API is planned."
+   "A stable, structured payload",
+   "A JSON POST carries the agent, contact, outcome, score and summary of each reviewed conversation."
   ],
   "features": [
    [
@@ -1586,16 +1184,15 @@ export const PAGES: Page[] = [
     "Required."
    ],
    [
-    "Public API",
-    "Planned."
+    "Secure delivery",
+    "Private network addresses and redirects are refused."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "solutions/sales",
   "title": "For sales",
-  "tagline": "More selling, less chasing",
+  "tagline": "More selling time for every rep",
   "intro": "Let agents prepare and rehearse the repetitive conversations so reps spend time where judgment matters.",
   "problem": [
    "Reps are stretched",
@@ -1606,13 +1203,13 @@ export const PAGES: Page[] = [
    ]
   ],
   "answer": [
-   "A practice field and a second set of hands",
+   "Rehearsal and coverage in one platform",
    "Build one agent per motion and review every conversation."
   ],
   "features": [
    [
     "Ramp faster",
-    "New hires spar with the agent."
+    "New hires rehearse against the agent."
    ],
    [
     "Cover more",
@@ -1626,8 +1223,7 @@ export const PAGES: Page[] = [
     "Hand off cleanly",
     "Summaries attached."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "solutions/marketing",
@@ -1663,13 +1259,12 @@ export const PAGES: Page[] = [
     "Export",
     "Feed your reports."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "solutions/growth",
   "title": "For growth teams",
-  "tagline": "Test messages like you test pages",
+  "tagline": "Test sales messaging with measured results",
   "intro": "Run controlled variations of openings and offers.",
   "problem": [
    "Voice is hard to experiment with",
@@ -1700,8 +1295,7 @@ export const PAGES: Page[] = [
     "Self-serve plays",
     "Trial conversion."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "solutions/revops",
@@ -1737,14 +1331,13 @@ export const PAGES: Page[] = [
     "Exports",
     "Full ownership."
    ]
-  ],
-  "planned": false
+  ]
  },
  {
   "slug": "solutions/enterprise",
   "title": "For enterprise",
   "tagline": "Control at scale",
-  "intro": "Guardrails, isolation and review for larger organisations.",
+  "intro": "Guardrails, isolation and review for larger organizations.",
   "problem": [
    "Big teams carry bigger risk",
    [
@@ -1754,8 +1347,8 @@ export const PAGES: Page[] = [
    ]
   ],
   "answer": [
-   "Govern before you grow",
-   "Start with reviewed playbooks and expand with custom terms."
+   "Govern before you scale",
+   "Standardize reviewed playbooks and enforce guardrails across every agent."
   ],
   "features": [
    [
@@ -1771,11 +1364,10 @@ export const PAGES: Page[] = [
     "Every transcript."
    ],
    [
-    "SSO",
-    "Planned."
+    "Auditable records",
+    "Every outcome ties back to a transcript."
    ]
-  ],
-  "planned": false
+  ]
  }
 ] as unknown as Page[];
 

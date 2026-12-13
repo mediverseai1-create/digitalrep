@@ -24,7 +24,7 @@ export async function startCall(agentId: string, contactId: string): Promise<{ i
   try {
     const { s } = await session();
     const { agent, contact } = await context(s, agentId, contactId);
-    if (!process.env.GEMINI_API_KEY) return { error: "AI is not configured. Set GEMINI_API_KEY on the server." };
+    if (!process.env.GEMINI_API_KEY) return { error: "The AI service is temporarily unavailable." };
     const { data: allowed } = await s.rpc("consume_call");
     if (!allowed) return { error: "You have used this month's calls. Upgrade on the Billing page." };
     const { data, error } = await s.from("calls").insert({ agent_id: agent.id, contact_id: contact?.id ?? null }).select("id").single();

@@ -14,7 +14,7 @@ export default async function Page() {
   const pct = (o: string) => (scored.length ? Math.round((100 * scored.filter((c) => c.outcome === o).length) / scored.length) : 0);
   const volume = range.map((d) => calls.filter((c) => c.created_at.startsWith(d)).length);
   const max = Math.max(1, ...volume);
-  const stats: [string, number | string][] = [["Calls (30 days)", calls.length], ["Average score", scored.length ? Math.round(scored.reduce((a, c) => a + c.score!, 0) / scored.length) : "—"], ["Qualified rate", `${pct("qualified")}%`], ["Booking rate", `${pct("meeting_booked")}%`]];
+  const stats: [string, number | string][] = [["Calls (30 days)", calls.length], ["Average score", scored.length ? Math.round(scored.reduce((a, c) => a + c.score!, 0) / scored.length) : "n/a"], ["Qualified rate", `${pct("qualified")}%`], ["Booking rate", `${pct("meeting_booked")}%`]];
   return (
     <>
       <h1>Analytics</h1>

@@ -1,18 +1,16 @@
-import Link from "next/link";
 import { Launch } from "@/components/Chrome";
 export const metadata = { title: "About us" };
 export default function Page() {
   return (
     <>
-      <section className="page-hero"><div className="wrap"><h1>Sound like you care.</h1><p>DigitalRep exists so that fewer buyers are ignored and more conversations start well.</p></div></section>
+      <section className="page-hero"><div className="wrap"><h1>The AI layer for revenue conversations.</h1><p>DigitalRep builds AI agents that help businesses respond faster, qualify consistently and learn from every conversation.</p></div></section>
       <section className="sec"><div className="wrap grid2">
-        <div><h2>Helping teams grow with care</h2><p className="muted mt-4">Most sales problems are attention problems. People ask a question and wait too long, or get an answer that ignores what they said. We build tools that help teams prepare, respond and learn.</p></div>
-        <div className="dark p-8"><h2>Good work at any hour</h2><p className="mt-4 opacity-80">An agent does not tire at the fortieth call. People should still decide what it says and when a human takes over.</p></div>
+        <div><h2>Revenue is won in the conversation</h2><p className="muted mt-4">Slow response, inconsistent discovery and unreviewed calls cost businesses pipeline. DigitalRep applies AI to all three: agents converse, the system analyzes, and leaders decide with evidence.</p></div>
+        <div className="dark p-8"><h2>AI executes. Leaders govern.</h2><p className="mt-4 opacity-80">Agents apply your playbook consistently. Your team sets the guardrails and decides when a person takes over.</p></div>
       </div></section>
       <section className="sec sand"><div className="wrap"><div className="head"><h2>What we hold to</h2></div><div className="grid3">
-        {[["Say what is true","Planned features are labelled. Sample data is marked."],["Keep people in charge","Guardrails and review come first."],["Respect the buyer","Opt-outs are honoured and pressure is not a tactic."]].map(([a, b]) => <div className="card" key={a}><h3>{a}</h3><p className="muted mt-3">{b}</p></div>)}
+        {[["Say what is true","Sample data and illustrative scenarios are always marked."],["Keep people in charge","Guardrails and review come first."],["Respect the buyer","Opt-outs are honored and pressure is not a tactic."]].map(([a, b]) => <div className="card" key={a}><h3>{a}</h3><p className="muted mt-3">{b}</p></div>)}
       </div></div></section>
-      <section className="sec" id="opportunities"><div className="wrap head"><h2>Work with us</h2><p>There are no open roles listed right now. You are welcome to introduce yourself.</p><p><Link href="/demo" className="btn mt-4">Get in touch</Link></p></div></section>
       <Launch />
     </>
   );

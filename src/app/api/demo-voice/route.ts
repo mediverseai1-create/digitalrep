@@ -14,13 +14,13 @@ export async function POST(req: Request) {
   const now = Date.now();
   const recent = (hits.get(ip) ?? []).filter((t) => now - t < 3600_000);
   all = all.filter((t) => now - t < 3600_000);
-  if (recent.length >= 12 || all.length >= 300) return Response.json({ error: "Demo limit reached. Create a free account to keep testing." }, { status: 429 });
+  if (recent.length >= 12 || all.length >= 300) return Response.json({ error: "Demo limit reached. Sign up to continue." }, { status: 429 });
   const body = Body.safeParse(await req.json().catch(() => null));
   if (!body.success) return Response.json({ error: "Invalid request." }, { status: 400 });
   if (hits.size > 5000) hits.clear();
   hits.set(ip, [...recent, now]); all.push(now);
   try {
-    const text = await reply(`You are the demo voice agent for DigitalRep, software for building and testing AI sales agents. Be ${body.data.tone}. Telephone dialling is not yet available; say so if asked.`, body.data.messages);
+    const text = await reply(`You are the demo voice agent for DigitalRep, an AI-native B2B platform for sales agents. Be ${body.data.tone}, authoritative and concise. Agents converse in the browser and do not place telephone calls; say so if asked. Never use emojis or em dashes.`, body.data.messages);
     return Response.json({ text });
   } catch (e) {
     console.error((e as Error).message);

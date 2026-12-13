@@ -27,7 +27,7 @@ export default function VoiceDemo() {
       <div className="visor">
         <small className="tracking-[.2em]">INCOMING CALL</small>
         <strong className="text-xl text-white">DigitalRep voice agent</strong>
-        <button type="button" className="call-btn" onClick={talk} aria-label="Tap to talk">✆</button>
+        <button type="button" className="call-btn" onClick={talk} aria-label="Tap to talk"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden className="mx-auto"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" /></svg></button>
         <small className="tracking-[.2em]">TAP TO TALK</small>
         <p className="line-clamp-3 max-w-xs text-sm" aria-live="polite">{status || turns.at(-1)?.text}</p>
         <form className="flex max-w-full gap-2" onSubmit={(e) => { e.preventDefault(); if (text.trim()) { send(text.trim()); setText(""); } }}>

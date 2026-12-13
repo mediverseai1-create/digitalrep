@@ -4,7 +4,7 @@ type Msg = { role: "user" | "agent"; text: string };
 
 async function gemini(system: string, messages: Msg[], json = false): Promise<string> {
   const key = process.env.GEMINI_API_KEY;
-  if (!key) throw new Error("AI is not configured. Set GEMINI_API_KEY on the server.");
+  if (!key) throw new Error("The AI service is temporarily unavailable.");
   const model = process.env.GEMINI_MODEL || "gemini-flash-lite-latest";
   const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: "POST",
@@ -24,7 +24,7 @@ async function gemini(system: string, messages: Msg[], json = false): Promise<st
 }
 
 export const reply = (system: string, messages: Msg[]) =>
-  gemini(`${system}\nThis is a spoken conversation. Reply in at most three short sentences. Never invent prices, facts or commitments. You cannot book, schedule or send anything yourself: if the buyer agrees a time, say you have noted it and the team will confirm.`, messages);
+  gemini(`${system}\nThis is a spoken conversation. Reply in at most three short sentences. Never invent prices, facts or commitments. Never use emojis or em dashes. You cannot book, schedule or send anything yourself: if the buyer agrees a time, say you have noted it and the team will confirm.`, messages);
 
 const Assessment = z.object({
   outcome: z.enum(["meeting_booked", "qualified", "follow_up", "support", "not_interested"]),

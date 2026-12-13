@@ -15,7 +15,7 @@ export default async function Page() {
       {!agents.count && <p className="note">Start by <Link className="accent" href="/app/agents">creating your first agent</Link>, then run a <Link className="accent" href="/app/test-call">test call</Link>.</p>}
       <div className="grid4">{stats.map(([l, v]) => <div className="card" key={l}><span className="muted">{l}</span><p className="text-4xl">{v}</p></div>)}</div>
       <div className="card scroll"><h3>Recent calls</h3>
-        {recent.data?.length ? <table><tbody>{recent.data.map((c) => <tr key={c.id}><td><Link className="accent" href={`/app/calls/${c.id}`}>{new Date(c.created_at).toLocaleString("en-GB")}</Link></td><td>{label(c.outcome)}</td><td>{c.score ?? "—"}</td><td>{c.summary}</td></tr>)}</tbody></table> : <p className="muted mt-2">No calls yet.</p>}
+        {recent.data?.length ? <table><tbody>{recent.data.map((c) => <tr key={c.id}><td><Link className="accent" href={`/app/calls/${c.id}`}>{new Date(c.created_at).toLocaleString("en-GB")}</Link></td><td>{label(c.outcome)}</td><td>{c.score ?? "n/a"}</td><td>{c.summary}</td></tr>)}</tbody></table> : <p className="muted mt-2">No calls yet.</p>}
       </div>
     </>
   );

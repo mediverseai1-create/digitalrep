@@ -3,7 +3,7 @@ import { useState } from "react";
 import { speak } from "./speech";
 
 const calls = [
-  ["Lead Qualification", "Picks up a stalled enquiry, asks what changed and qualifies.", "#8b79c9", "Hi Sam, you asked about us last month. Is slow follow-up still the problem you wanted to solve?"],
+  ["Lead Qualification", "Picks up a stalled inquiry, asks what changed and qualifies.", "#8b79c9", "Hi Sam, you asked about us last month. Is slow follow-up still the problem you wanted to solve?"],
   ["Account Expansion", "Learns how a customer is using the product and spots room to grow.", "#7f98c4", "You mentioned a second team. What would they need to do in their first week?"],
   ["Inbound Sales Line", "Answers, understands the need and points the caller the right way.", "#c4708a", "Thanks for calling. Are you comparing options, or do you need help with an existing account?"],
   ["Churn Prevention", "Checks in, listens for friction and escalates early.", "#dd8c62", "Before your renewal, what has been harder than you expected?"],
@@ -22,7 +22,7 @@ export default function Reel() {
           <small className="accent font-semibold">Sample line</small>
           <span>
             <h3>{t}</h3><span className="mt-2 block text-sm opacity-80">{d}</span>
-            {on === i && <span className="mt-4 block rounded-full border border-white/25 px-4 py-2 text-sm">▶ Play sample voice</span>}
+            {on === i && <span className="mt-4 block rounded-full border border-white/25 px-4 py-2 text-sm">Select again to play the voice</span>}
           </span>
         </button>
       ))}
