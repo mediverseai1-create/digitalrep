@@ -24,7 +24,7 @@ async function gemini(system: string, messages: Msg[], json = false): Promise<st
 }
 
 export const reply = (system: string, messages: Msg[]) =>
-  gemini(`${system}\nThis is a spoken conversation. Reply in at most three short sentences. Never invent prices, facts or commitments.`, messages);
+  gemini(`${system}\nThis is a spoken conversation. Reply in at most three short sentences. Never invent prices, facts or commitments. You cannot book, schedule or send anything yourself: if the buyer agrees a time, say you have noted it and the team will confirm.`, messages);
 
 const Assessment = z.object({
   outcome: z.enum(["meeting_booked", "qualified", "follow_up", "support", "not_interested"]),
